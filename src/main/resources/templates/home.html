@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Система поручений по ценным бумагам</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 900px; margin: 40px auto; padding: 20px; }
+        .logo { text-align: center; margin: 20px 0; }
+        .nav { display: flex; gap: 20px; justify-content: center; margin-top: 30px; }
+        .nav a { padding: 12px 24px; background: #007bff; color: white; text-decoration: none; border-radius: 4px; }
+        .nav a:hover { background: #0056b3; }
+    </style>
+</head>
+<body>
+    <h1>Добро пожаловать в систему управления поручениями по ценным бумагам</h1>
+    
+    <div class="logo">
+        <!-- Логотип: поместите файл logo.png в src/main/resources/static/images/ -->
+        <img th:src="@{/images/logo.png}" alt="Логотип" width="200">
+    </div>
+
+    <p style="text-align: center; color: #555;">
+        Информационная подсистема для регистрации и обработки поручений клиентов на сделки с ценными бумагами.
+    </p>
+
+    <div class="nav">
+        <!-- Две ссылки согласно заданию ЛР 2.2 -->
+        <a th:href="@{/orders}">📋 Управление поручениями</a>
+        <a th:href="@{/references}">🗂️ Справочники (валюты, типы сделок)</a>
+    </div>
+</body>
+</html>
